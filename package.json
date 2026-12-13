@@ -19,7 +19,8 @@
 	"devEngines": {
 		"packageManager": {
 			"name": "npm",
-			"version": ">=10"
+			"version": ">=11 <12",
+			"onFail": "ignore"
 		}
 	},
 	"devDependencies": {
